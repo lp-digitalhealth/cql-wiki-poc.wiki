@@ -2,7 +2,11 @@
 
 CQL is a high-level, domain-specific language focused on clinical quality and care delivery. It is designed to be human-readable while enabling precise expression of clinical logic for quality measures, decision support, and public health reporting.
 
-**[View Full Specification →](https://cql.hl7.org/index.html)**
+**[View Full Specification](https://cql.hl7.org/index.html)**
+
+#### New to CQL?
+Visit [Getting Started with CQL](Getting-started)
+
 ## 🎯 Choose Your Path
 
 | 📊 **Measure Developer**<br>**[📖 Enter Hub →](Measure-Developer-Hub)** | ⚙️ **Engine Developer**<br>**[🔧 Enter Hub →](Engine-Developer-Hub)** | 👤 **CQL User**<br>**[🚀 Enter Hub →](CQL-User-Hub)** |
