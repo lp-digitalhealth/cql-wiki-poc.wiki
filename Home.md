@@ -1,21 +1,13 @@
-# Clinical Quality Language (CQL)
-### HL7 Standard for Clinical Knowledge Expression
+# Clinical Quality Language (CQL) Knowledge Hub
 
 CQL is a high-level, domain-specific language focused on clinical quality and care delivery. It is designed to be human-readable while enabling precise expression of clinical logic for quality measures, decision support, and public health reporting.
 
 **[View Full Specification →](https://cql.hl7.org/index.html)**
-
----
-
 ## 🎯 Choose Your Path
 
-| 📊 **Measure Developer**<br>**[📖 Enter Measure Developer Hub →](Measure-Developer-Hub)** | ⚙️ **Engine Developer**<br>**[🔧 Enter Engine Developer Hub →](Engine-Developer-Hub)** | 👤 **CQL User**<br>**[🚀 Enter CQL User Hub →](CQL-User-Hub)** |
+| 📊 **Measure Developer**<br>**[📖 Enter Hub →](Measure-Developer-Hub)** | ⚙️ **Engine Developer**<br>**[🔧 Enter Hub →](Engine-Developer-Hub)** | 👤 **CQL User**<br>**[🚀 Enter Hub →](CQL-User-Hub)** |
 |:---|:---|:---|
-| **Building quality measures and clinical decision support** | **Building CQL execution engines and infrastructure** | **Using CQL in implementation guides and specifications** |
-| <br>**Perfect for you if you're:** | <br>**Perfect for you if you're:** | <br>**Perfect for you if you're:** |
-| • Authoring quality measures<br>• Creating CDS logic<br>• Familiar with CQL syntax | • Implementing CQL engines<br>• Building parsers/tooling<br>• Developing infrastructure | • Working with Da Vinci/HEDIS<br>• Using existing IGs<br>• Reading CQL logic |
-| <br>**Resources include:** | <br>**Resources include:** | <br>**Resources include:** |
-| Language spec • Best practices<br>Development patterns • Testing tools | Implementation guides • Architecture<br>Conformance • Integration specs | Quick starts • Reading guides<br>Common patterns • IG resources |
+| **For:** Authoring quality measures and clinical decision support<br><br>**Find:** Language specs, best practices, development patterns, testing tools | **For:** Implementing CQL engines and building infrastructure<br><br>**Find:** Implementation guides, architecture, conformance, integration specs | **For:** Using CQL in IGs like Da Vinci and HEDIS<br><br>**Find:** Quick starts, reading guides, common patterns, IG resources |
 
 ---
 
