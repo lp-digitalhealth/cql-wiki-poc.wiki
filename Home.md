@@ -1,6 +1,6 @@
 # Clinical Quality Language (CQL) Knowledge Hub
 
-CQL is a high-level, domain-specific language focused on clinical quality and care delivery. It is designed to be human-readable while enabling precise expression of clinical logic for quality measures, decision support, and public health reporting.
+Clinical Quality Language (CQL) is a high-level, domain-specific language focused on clinical quality and targeted at measure and decision support artifact authors. It is designed to be human-readable while enabling precise expression of clinical logic for quality measures, decision support, and public health reporting.
 
 **[View Full Specification](https://cql.hl7.org/index.html)**
 
