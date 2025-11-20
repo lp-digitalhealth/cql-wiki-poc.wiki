@@ -4,8 +4,7 @@ CQL is a high-level, domain-specific language focused on clinical quality and ca
 
 **[View Full Specification](https://cql.hl7.org/index.html)**
 
-#### New to CQL?
-Visit [Getting Started with CQL](Getting-started)
+
 
 ## 🎯 Choose Your Path
 
@@ -15,7 +14,7 @@ Visit [Getting Started with CQL](Getting-started)
 
 ---
 
-**Need help deciding?** Check out our [Getting Started Guide](Getting-Started) or [FAQ](FAQ)
+**Need help deciding or new to CQL?** Check out our [Getting Started Guide](Getting-Started) or [FAQ](FAQ)
 
 ---
 
