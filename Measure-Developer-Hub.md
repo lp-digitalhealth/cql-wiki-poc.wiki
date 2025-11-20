@@ -75,10 +75,10 @@ define "Patient Has Diabetes":
 <h3>📝 Language Specification</h3>
 <p>Complete reference for CQL syntax, operators, and functions.</p>
 <ul>
-<li><a href="https://claude.ai/chat/b0b74dd4-0b8b-4f10-a763-82b8d8093048#">Data Types</a></li>
-<li><a href="https://claude.ai/chat/b0b74dd4-0b8b-4f10-a763-82b8d8093048#">Operators and Functions</a></li>
-<li><a href="https://claude.ai/chat/b0b74dd4-0b8b-4f10-a763-82b8d8093048#">Libraries and Dependencies</a></li>
-<li><a href="https://claude.ai/chat/b0b74dd4-0b8b-4f10-a763-82b8d8093048#">Terminology Integration</a></li>
+<li><a>Data Types</a></li>
+<li><a>Operators and Functions</a></li>
+<li><a>Libraries and Dependencies</a></li>
+<li><a>Terminology Integration</a></li>
 </ul>
 <h3>✍️ Authoring Guidelines</h3>
 <p>Best practices for writing clear, maintainable CQL.</p>
