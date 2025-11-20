@@ -21,8 +21,8 @@ Clinical Quality Language (CQL) is a high-level, domain-specific language focuse
 <div align="center">
 
 ### Additional Resources
-[CQL Specification](https://cql.hl7.org/) • [GitHub Repository](#) • [Community Forum](#) • [Contributing Guidelines](Contributing)
+[CQL Specification](https://cql.hl7.org/) • [GitHub Repository](https://github.com/orgs/cqframework) • 
 
-<sub>Maintained by the CQL Community</sub>
+<sub>Maintained by the Digital Quality Implementers Community and CQ Framework Team</sub>
 
 </div>
