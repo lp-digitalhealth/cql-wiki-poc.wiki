@@ -9,8 +9,6 @@
 <hr>
 <h2>Documentation Matrix</h2>
 
-## Documentation Matrix
-
 | **Type** | **Specification** | **Implementation Guidance** | **Model** | **Content** |
 |:---|:---|:---|:---|:---|
 | **HL7 Published** | • [FHIR CR](http://hl7.org/fhir/)<br>• [CQL](https://cql.hl7.org/)<br>• [Using CQL](http://hl7.org/fhir/uv/cql/)<br>• [QM IG](http://hl7.org/fhir/us/cqfmeasures/)<br>• [DEQM IG](http://hl7.org/fhir/us/davinci-deqm/) | • [FHIRHelpers](https://www.fhir.org/guides/cqf/common/Library-FHIRHelpers.html)<br>• [FHIRCommon](http://fhir.org/guides/cqf/common/)<br>• [CQL US](http://hl7.org/fhir/us/cql/) | • [US Core](http://hl7.org/fhir/us/core/)<br>• [QI-Core](http://hl7.org/fhir/us/qicore/)<br>• [CARIN BB](http://hl7.org/fhir/us/carin-bb/) | |
@@ -25,9 +23,8 @@
 
 Study and contribute to existing CQL engines:
 
-- **[Java CQL Engine](https://github.com/cqframework/cql-engine)** - Reference implementation in Java
-- **[.NET CQL SDK](https://github.com/FirelyTeam/cql-sdk-dotnet)** - Implementation for .NET
-- **[CQL Evaluator](https://github.com/DBCG/cql-evaluator)** - FHIR-focused evaluation service
+- **[Java CQL Engine](https://github.com/cqframework/clinical-reasoning)** - Reference implementation in Java
+- **[.NET CQL SDK](https://github.com/FirelyTeam/firely-cql-sdk)** - Implementation for .NET
 
 ### Essential Specifications
 
@@ -38,6 +35,9 @@ Study and contribute to existing CQL engines:
 ### Testing & Conformance
 
 - **[CQL Test Suite](https://github.com/cqframework/cql-tests)** - Conformance test cases
+- **[CQL Test Runner](https://github.com/cqframework/cql-tests-runner/tree/main)** - Node.js app to run unit tests against any public-facing CQL Engine endpoint
+- **[CQL Test Results](https://github.com/cqframework/cql-tests-results)** - Repository of test results against known engines
+
 - **[CQL Translator](https://github.com/cqframework/clinical_quality_language)** - Reference translator/validator
 - **[HL7 Connectathons](https://www.hl7.org/events/fhir-connectathon/)** - Testing events
 
@@ -71,4 +71,3 @@ Study and contribute to existing CQL engines:
 - **Real-time chat:** [CQL Stream on chat.fhir.org](https://chat.fhir.org/#narrow/stream/179220-cql)
 - **GitHub issues:** [CQL Specification Issues](https://github.com/cqframework/clinical_quality_language/issues)
 - **Connectathons:** [HL7 FHIR Connectathon](https://www.hl7.org/events/fhir-connectathon/)
-
